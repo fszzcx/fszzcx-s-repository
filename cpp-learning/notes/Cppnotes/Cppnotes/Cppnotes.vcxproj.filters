@@ -21,6 +21,9 @@
     <ClCompile Include="basicgrammar.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="practice.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="h&amp;cpp.h">

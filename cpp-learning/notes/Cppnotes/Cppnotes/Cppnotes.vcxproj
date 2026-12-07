@@ -141,6 +141,7 @@
   <ItemGroup>
     <ClCompile Include="basicgrammar.cpp" />
     <ClCompile Include="decltype.cpp" />
+    <ClCompile Include="practice.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="constpro.h" />
