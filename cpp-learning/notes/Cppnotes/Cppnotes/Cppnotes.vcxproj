@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="array.cpp" />
     <ClCompile Include="basicgrammar.cpp" />
     <ClCompile Include="decltype.cpp" />
     <ClCompile Include="practice.cpp" />
